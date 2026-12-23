@@ -5,15 +5,16 @@ document.addEventListener("DOMContentLoaded", () => {
   const form = document.getElementById("rsvp-form");
   if (!form) return;
 
-  const details   = document.getElementById("teilnahme-details");
-  const anzahl    = document.getElementById("anzahl");
-  const kinder    = document.getElementById("kinder");
-  const nameInput = document.getElementById("name");
-  const honeypot  = form.querySelector(".hp-field");
-  const submitBtn = form.querySelector("button[type='submit']");
-  const errorBox  = document.getElementById("rsvp-error");
-  const failBox   = document.getElementById("rsvp-fail");
-  const successBox = document.getElementById("rsvp-success");
+  const details     = document.getElementById("teilnahme-details");
+  const anzahl      = document.getElementById("anzahl");
+  const kinder      = document.getElementById("kinder");
+  const nameInput   = document.getElementById("name");
+  const honeypot    = form.querySelector(".hp-field");
+  const submitBtn   = form.querySelector("button[type='submit']");
+  const errorBox    = document.getElementById("rsvp-error");
+  const failBox     = document.getElementById("rsvp-fail");
+  const successJa   = document.getElementById("rsvp-success-ja");
+  const successNein = document.getElementById("rsvp-success-nein");
 
   const getTeilnahme = () =>
     form.querySelector("input[name='teilnahme']:checked")?.value || "";
@@ -72,6 +73,9 @@ document.addEventListener("DOMContentLoaded", () => {
       });
 
       form.hidden = true;
+
+      // Je nach Antwort die passende Danke-Meldung zeigen
+      const successBox = isJa ? successJa : successNein;
       successBox.hidden = false;
       successBox.scrollIntoView({ behavior: "smooth", block: "center" });
     } catch (err) {

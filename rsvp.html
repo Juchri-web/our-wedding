@@ -32,8 +32,8 @@
       <section>
         <h2 data-de="Anmeldung" data-en="RSVP"></h2>
 
-        <p data-de="Bitte gebt uns so bald wie möglich Bescheid, ob ihr dabei seid."
-           data-en="Please let us know as soon as possible whether you can join us."></p>
+        <p data-de="Bitte gebt uns bis zum DD/MM/YY Bescheid, ob ihr dabei seid."
+           data-en="Please let us know by DD/MM/YY whether you can join us."></p>
 
         <form id="rsvp-form" class="rsvp-form" novalidate>
 
@@ -104,9 +104,16 @@
 
         </form>
 
-        <div id="rsvp-success" class="rsvp-success" hidden>
+        <!-- Danke-Meldung bei Zusage -->
+        <div id="rsvp-success-ja" class="rsvp-success" hidden>
           <p data-de="Danke! Wir haben deine Antwort erhalten und freuen uns auf euch."
              data-en="Thank you! We’ve received your reply and can’t wait to see you."></p>
+        </div>
+
+        <!-- Danke-Meldung bei Absage -->
+        <div id="rsvp-success-nein" class="rsvp-success" hidden>
+          <p data-de="Schade, dass du nicht dabei sein kannst. Danke, dass du uns Bescheid gibst!"
+             data-en="We’re sorry you can’t make it. Thank you for letting us know!"></p>
         </div>
 
       </section>
