@@ -30,20 +30,95 @@
 
     <main>
       <section>
-        <h2 data-de="Anmeldung zur Feier" data-en="RSVP"></h2>
+        <h2 data-de="Anmeldung" data-en="RSVP"></h2>
 
-        <p data-de="Das Formular zur Anmeldung wird demnächst ergänzt."
-           data-en="The RSVP form will be added soon."></p>
+        <p data-de="Bitte gebt uns so bald wie möglich Bescheid, ob ihr dabei seid."
+           data-en="Please let us know as soon as possible whether you can join us."></p>
+
+        <form id="rsvp-form" class="rsvp-form" novalidate>
+
+          <!-- Honeypot: für Menschen unsichtbar, Bots füllen es oft aus -->
+          <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <!-- Name -->
+          <div class="form-group">
+            <label for="name" data-de="Dein Name" data-en="Your name"></label>
+            <input type="text" id="name" name="name" autocomplete="name">
+          </div>
+
+          <!-- Teilnahme -->
+          <fieldset class="form-group">
+            <legend data-de="Kommst du?" data-en="Will you attend?"></legend>
+
+            <label class="radio-option">
+              <input type="radio" name="teilnahme" value="ja">
+              <span data-de="Ja, ich bin dabei!" data-en="Yes, I’m in!"></span>
+            </label>
+
+            <label class="radio-option">
+              <input type="radio" name="teilnahme" value="nein">
+              <span data-de="Nein, leider nicht" data-en="No, unfortunately not"></span>
+            </label>
+          </fieldset>
+
+          <!-- Details nur bei "Ja" sichtbar -->
+          <div id="teilnahme-details" class="rsvp-details">
+
+            <div class="form-group">
+              <label for="anzahl" data-de="Anzahl Personen (inkl. dir)" data-en="Number of guests (incl. you)"></label>
+              <select id="anzahl" name="anzahl">
+                <option value="" data-de="Bitte wählen" data-en="Please choose"></option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="kinder" data-de="Davon Kinder (Anzahl)" data-en="Of which children"></label>
+              <select id="kinder" name="kinder">
+                <option value="0">0</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+              </select>
+            </div>
+
+          </div>
+
+          <p id="rsvp-error" class="rsvp-error" hidden
+             data-de="Bitte fülle alle Pflichtfelder aus. Bei „Ja“ gib bitte die Anzahl der Personen an. Kinder können nicht mehr sein als Personen."
+             data-en="Please fill in all required fields. If you’re coming, please enter the number of guests. Children can’t exceed the number of guests."></p>
+
+          <p id="rsvp-fail" class="rsvp-fail" hidden
+             data-de="Das hat leider nicht geklappt. Bitte versuche es noch einmal."
+             data-en="Something went wrong. Please try again."></p>
+
+          <button type="submit" class="btn-primary" data-de="Absenden" data-en="Send"></button>
+
+        </form>
+
+        <div id="rsvp-success" class="rsvp-success" hidden>
+          <p data-de="Danke! Wir haben deine Antwort erhalten und freuen uns auf euch."
+             data-en="Thank you! We’ve received your reply and can’t wait to see you."></p>
+        </div>
+
       </section>
     </main>
 
     <footer>
-      <p data-de="© Unsere Hochzeit" data-en="© Our Wedding"></p>
+      <p data-de="© Julia & Chris" data-en="© Julia & Chris"></p>
     </footer>
 
   </div>
 
   <script src="js/script.js"></script>
+  <script src="js/rsvp.js"></script>
 </body>
 </html>
-
