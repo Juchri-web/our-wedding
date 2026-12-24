@@ -28,64 +28,76 @@
       </nav>
     </header>
 
-  
-      <!-- Stichpunkte für später -->
-      <!--
-      <section>
-        <h2 data-de="Wichtige Informationen" data-en="Important Information"></h2>
-
-        <ul>
-          <li data-de="Adresse" data-en="Address"></li>
-          <li data-de="Anfahrt" data-en="Getting there"></li>
-          <li data-de="Unterkunft" data-en="Accommodation"></li>
-          <li data-de="Dresscode" data-en="Dress code"></li>
-          <li data-de="Geschenke" data-en="Gifts"></li>
-        </ul>
-
-        <p data-de="Die vollständigen Infos werden später ergänzt."
-           data-en="Full information will be added later."></p>
-      </section>
-      -->
-
     <main>
-  <section id="infos" class="info-section">
-    <h2 data-de="Infos" data-en="Logistics"></h2>
 
-    <div class="info-grid">
+      <!-- Übersicht mit Sprunglinks -->
+      <section class="info-overview">
+        <h2 data-de="Infos" data-en="Logistics"></h2>
 
-      <!-- Linke Spalte: Adresse -->
-      <div class="info-text">
+        <nav class="info-nav">
+          <a href="#adresse" data-de="Adresse" data-en="Address"></a>
+          <a href="#unterkunft" data-de="Unterkunft" data-en="Accommodation"></a>
+          <a href="#anreise" data-de="Anreise" data-en="Getting there"></a>
+          <a href="#dresscode" data-de="Dresscode" data-en="Dress code"></a>
+        </nav>
+      </section>
+
+      <!-- Adresse mit Karte -->
+      <section id="adresse" class="info-card">
         <h3 data-de="Adresse" data-en="Address"></h3>
 
-        <p>
-          <span>Carrer Llucet, 19</span><br>
-          <span>03530 La Nucía, Alicante</span><br>
-          <span data-de="Spanien" data-en="Spain"></span>
-        </p>
+        <div class="info-grid">
 
-        <p>
-          <a href="https://www.google.com/maps?q=Carrer+Llucet+19+03530+La+Nucia+Alicante+Spain"
-             target="_blank" rel="noopener"
-             data-de="In Google Maps öffnen"
-             data-en="Open in Google Maps"></a>
-        </p>
-      </div>
+          <div class="info-text">
+            <p>
+              <span>Carrer Llucet, 19</span><br>
+              <span>03530 La Nucía, Alicante</span><br>
+              <span data-de="Spanien" data-en="Spain"></span>
+            </p>
 
-      <!-- Rechte Spalte: eingebettete Karte -->
-      <div class="info-map">
-        <iframe
-          src="https://www.google.com/maps?q=Carrer+Llucet+19+03530+La+Nucia+Alicante+Spain&output=embed"
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-          allowfullscreen>
-        </iframe>
-      </div>
+            <p>
+              <a href="https://www.google.com/maps?q=Carrer+Llucet+19+03530+La+Nucia+Alicante+Spain"
+                 target="_blank" rel="noopener"
+                 data-de="In Google Maps öffnen"
+                 data-en="Open in Google Maps"></a>
+            </p>
+          </div>
 
-    </div>
-  </section>
-</main>
+          <div class="info-map">
+            <iframe
+              src="https://www.google.com/maps?q=Carrer+Llucet+19+03530+La+Nucia+Alicante+Spain&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Unterkunft (Platzhalter) -->
+      <section id="unterkunft" class="info-card">
+        <h3 data-de="Unterkunft" data-en="Accommodation"></h3>
+        <p class="coming-soon" data-de="Kommt bald." data-en="Coming soon."></p>
+      </section>
+
+      <!-- Anreise (Platzhalter) -->
+      <section id="anreise" class="info-card">
+        <h3 data-de="Anreise" data-en="Getting there"></h3>
+        <p class="coming-soon" data-de="Kommt bald." data-en="Coming soon."></p>
+      </section>
+
+      <!-- Dresscode (Platzhalter) -->
+      <section id="dresscode" class="info-card">
+        <h3 data-de="Dresscode" data-en="Dress code"></h3>
+        <p class="coming-soon" data-de="Kommt bald." data-en="Coming soon."></p>
+      </section>
+
+    </main>
+
     <footer>
       <p data-de="© Julia & Chris" data-en="© Julia & Chris"></p>
+
     </footer>
 
   </div>
@@ -93,4 +105,3 @@
   <script src="js/script.js"></script>
 </body>
 </html>
-

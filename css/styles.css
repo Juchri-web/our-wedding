@@ -635,6 +635,50 @@ section h2::before {
   }
 }
 
+/* ---- Infos: Sprunglinks & Karten ---- */
+
+/* Sprungziele: Überschrift bleibt beim Anspringen sichtbar */
+section[id] {
+  scroll-margin-top: 24px;
+}
+
+.info-nav {
+  flex-wrap: wrap;
+  row-gap: 12px;
+  margin: 24px 0 8px;
+}
+
+.info-card h3 {
+  margin-top: 0;
+  color: #6e4c3a;
+  font-size: 1.3rem;
+}
+
+.info-card p {
+  margin-bottom: 0.75rem;
+}
+
+.info-card p:last-child {
+  margin-bottom: 0;
+}
+
+.coming-soon {
+  color: #9b8b7c;
+  font-style: italic;
+  margin: 0;
+}
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+  .info-card h3 {
+    color: #e9dccd;
+  }
+
+  .coming-soon {
+    color: #b9b0a7;
+  }
+}
+
 }
 
 
