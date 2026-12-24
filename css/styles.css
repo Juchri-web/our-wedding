@@ -126,11 +126,6 @@ section {
 }
 /* Infos / Logistics Layout */
 
-.info-section {
-  /* nutzt dein normales section-Card-Design,
-     hier könntest du bei Bedarf noch Spezielles ergänzen */
-}
-
 .info-grid {
   display: flex;
   gap: 32px;
@@ -709,6 +704,29 @@ section[id] {
     color: #e9dccd;
   }
 }
+
+/* ---- Hero: Schriftzug als Grafik ---- */
+.hero-logo {
+  display: block;
+  width: 60vw;
+  max-width: 420px;
+  height: auto;
+  margin-bottom: 8px;
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.35));
+}
+
+@media (max-width: 600px) {
+  .hero-logo {
+    width: 70vw;
+    max-width: 300px;
+  }
+}
+/* ---- Hero: Sprachabhängige Logos ---- */
+html[lang="de"] .hero-logo-en,
+html[lang="en"] .hero-logo-de {
+  display: none;
+}
+
 
 }
 

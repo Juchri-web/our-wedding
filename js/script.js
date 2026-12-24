@@ -1,6 +1,9 @@
 function setLanguage(lang) {
   localStorage.setItem("lang", lang);
 
+  // Sprache auch im <html>-Tag setzen (steuert die Logo-Umschaltung per CSS)
+  document.documentElement.lang = lang;
+
   // normale Texte
   document.querySelectorAll("[data-de]").forEach(el => {
     const text = el.getAttribute(`data-${lang}`);
@@ -34,25 +37,7 @@ document.addEventListener("DOMContentLoaded", () => {
         entry.target.classList.add("visible");
       }
     });
-  }, {
-    threshold: 0.2
-  });
-
-  items.forEach(item => observer.observe(item));
-});
-
-// ---- Timeline Scroll Animation ----
-document.addEventListener("DOMContentLoaded", () => {
-  const items = document.querySelectorAll(".timeline-item");
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("visible");
-      }
-    });
   }, { threshold: 0.2 });
 
   items.forEach(item => observer.observe(item));
 });
-
