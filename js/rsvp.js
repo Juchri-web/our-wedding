@@ -15,6 +15,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const failBox     = document.getElementById("rsvp-fail");
   const successJa   = document.getElementById("rsvp-success-ja");
   const successNein = document.getElementById("rsvp-success-nein");
+  const intro       = document.getElementById("rsvp-intro");
+
 
   const getTeilnahme = () =>
     form.querySelector("input[name='teilnahme']:checked")?.value || "";
@@ -73,6 +75,8 @@ document.addEventListener("DOMContentLoaded", () => {
       });
 
       form.hidden = true;
+            if (intro) intro.hidden = true;
+
 
       // Je nach Antwort die passende Danke-Meldung zeigen
       const successBox = isJa ? successJa : successNein;
