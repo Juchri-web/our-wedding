@@ -679,6 +679,37 @@ section[id] {
   }
 }
 
+/* ---- Infos: Unterüberschriften & Links ---- */
+
+.info-card h4 {
+  margin: 24px 0 12px;
+  color: #6e4c3a;
+  font-size: 1.1rem;
+}
+
+.info-card h4:first-of-type {
+  margin-top: 12px;
+}
+
+.info-card a {
+  color: #6e4c3a;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(194,162,141,0.6);
+  padding-bottom: 1px;
+  transition: border-color 0.25s;
+}
+
+.info-card a:hover {
+  border-bottom-color: #c2a28d;
+}
+
+@media (prefers-color-scheme: dark) {
+  .info-card h4,
+  .info-card a {
+    color: #e9dccd;
+  }
+}
+
 }
 
 
