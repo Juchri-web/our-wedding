@@ -214,10 +214,6 @@ footer {
     right: 20px;
   }
 
-  .hero-logo {
-    margin-bottom: 4px; /* überschreibt den Desktop-Wert von -50px */
-  }
-
   .hero-text h1 {
     max-width: 12ch;
     font-size: 2.2rem;
@@ -498,6 +494,7 @@ section h2::before {
   nav a:hover::after {
     background-color: #c7b3a2;
   }
+}
   
   /* ---- RSVP / Anmeldung ---- */
 
@@ -734,6 +731,7 @@ section[id] {
   .hero-logo {
     width: 70vw;
     max-width: 300px;
+    margin-bottom: 4px;
   }
 }
 /* ---- Hero: Sprachabhängige Logos ---- */
@@ -743,7 +741,7 @@ html[lang="en"] .hero-logo-de {
 }
 
 
-}
+
 
 
 
