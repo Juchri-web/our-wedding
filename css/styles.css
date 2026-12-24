@@ -198,9 +198,14 @@ footer {
   }
 
   .hero-text {
-    bottom: 260px;   /* o.Ä., bis der Text schön über euren Köpfen sitzt */
+    top: 40px;      /* Abstand vom oberen Bildrand, größer = weiter nach unten */
+    bottom: auto;   /* hebt bottom: 260px auf */
     left: 20px;
     right: 20px;
+  }
+
+  .hero-logo {
+    margin-bottom: 4px; /* überschreibt den Desktop-Wert von -50px */
   }
 
   .hero-text h1 {
