@@ -208,7 +208,7 @@ footer {
   }
 
   .hero-text {
-    top: 20px;      /* Abstand vom oberen Bildrand, größer = weiter nach unten */
+    top: 5px;      /* Abstand vom oberen Bildrand, größer = weiter nach unten */
     bottom: auto;   /* hebt bottom: 260px auf */
     left: 20px;
     right: 20px;
