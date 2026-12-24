@@ -1,4 +1,6 @@
-/* Global */
+/* ==========================================================
+   Global
+   ========================================================== */
 
 /* Schrift lokal eingebunden (Petrona, variabel) */
 @font-face {
@@ -24,8 +26,10 @@ body {
   padding: 20px;
 }
 
-/* HERO FULL-WIDTH */
-/* Desktop / Standard */
+/* ==========================================================
+   Hero (Startseite)
+   ========================================================== */
+
 .hero {
   width: 100%;
   height: 55vh;
@@ -33,11 +37,9 @@ body {
   position: relative;
   background-image: url('../assets/images/hero-desktop.jpg');
   background-size: cover;
-  background-position: center; /* leicht nach oben, Gesichter nicht zu mittig */
+  background-position: center;
   border: 0;
 }
-
-/* Overlay und Text bleiben wie bisher */
 
 .hero::after {
   content: "";
@@ -56,19 +58,32 @@ body {
   text-shadow: 0 3px 8px rgba(0,0,0,0.35);
 }
 
-.hero-text h1 {
-  font-weight: 400;
-  letter-spacing: 0.5px;
-  margin-bottom: 0.2em;   /* NEU: kleiner Abstand nach unten */
-}
-
 .hero-text p {
   font-weight: 300;
   opacity: 0.95;
-  margin-top: 0;          /* NEU: keinen extra Abstand nach oben */
+  margin-top: 0;
 }
 
-/* Navigation */
+/* Schriftzug als Grafik */
+.hero-logo {
+  display: block;
+  width: 60vw;
+  max-width: 320px;
+  height: auto;
+  margin-bottom: -50px;
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.35));
+}
+
+/* Sprachabhängige Logos */
+html[lang="de"] .hero-logo-en,
+html[lang="en"] .hero-logo-de {
+  display: none;
+}
+
+/* ==========================================================
+   Navigation
+   ========================================================== */
+
 header {
   text-align: center;
   padding: 30px 0 10px;
@@ -104,7 +119,7 @@ nav a:hover::after {
   width: 100%;
 }
 
-/* Language buttons */
+/* Sprachbuttons */
 #language-toggle button {
   margin: 0 6px;
   padding: 6px 12px;
@@ -122,7 +137,10 @@ nav a:hover::after {
   color: white;
 }
 
-/* Section */
+/* ==========================================================
+   Kacheln und Footer
+   ========================================================== */
+
 section {
   background: white;
   padding: 32px;
@@ -130,64 +148,9 @@ section {
   border-radius: 14px;
   box-shadow: 0 4px 14px rgba(0,0,0,0.07);
 }
-/* eigene Klasse für mittigen Text */
+
 .section-centered {
   text-align: center;
-}
-/* Infos / Logistics Layout */
-
-.info-grid {
-  display: flex;
-  gap: 32px;
-  align-items: stretch;
-  margin-top: 24px;
-}
-
-.info-text,
-.info-map {
-  flex: 1;
-}
-
-/* Text-Spalte */
-.info-text h3 {
-  margin-top: 0;
-  color: #6e4c3a;
-  font-size: 1.2rem;
-}
-
-.info-text p {
-  margin-bottom: 0.75rem;
-}
-
-.info-text a {
-  color: #6e4c3a;
-  text-decoration: none;
-  border-bottom: 1px solid rgba(194,162,141,0.6);
-  padding-bottom: 1px;
-}
-
-.info-text a:hover {
-  border-bottom-color: rgba(194,162,141,1);
-}
-
-/* Maps-Spalte */
-.info-map iframe {
-  width: 100%;
-  min-height: 260px;
-  border: 0;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-}
-
-/* Responsiv: untereinander statt nebeneinander */
-@media (max-width: 800px) {
-  .info-grid {
-    flex-direction: column;
-  }
-
-  .info-map iframe {
-    min-height: 220px;
-  }
 }
 
 footer {
@@ -198,34 +161,10 @@ footer {
   color: #AFA399;
 }
 
-/* Mobile: eigenes Bild + angepasste Position */
-@media (max-width: 600px) {
+/* ==========================================================
+   Überschriften-Ornament
+   ========================================================== */
 
-  .hero {
-    height: 60vh;
-    background-image: url('../assets/images/hero-mobile.jpg');
-    background-position: center; /* Textzone oben im Bild */
-  }
-
-  .hero-text {
-    top: 5px;      /* Abstand vom oberen Bildrand, größer = weiter nach unten */
-    bottom: auto;   /* hebt bottom: 260px auf */
-    left: 20px;
-    right: 20px;
-  }
-
-  .hero-text h1 {
-    max-width: 12ch;
-    font-size: 2.2rem;
-    line-height: 1.1;
-  }
-
-  .hero-text p {
-    margin-top: 0;
-  }
-}
-
-/* --- Section Intro Ornament ❧ --- */
 section h2 {
   position: relative;
   padding-top: 40px;
@@ -244,7 +183,10 @@ section h2::before {
   line-height: 1;
 }
 
-/* Fullscreen Intro Overlay (fade in + fade out) */
+/* ==========================================================
+   Intro-Overlay
+   ========================================================== */
+
 #intro-overlay {
   position: fixed;
   inset: 0;
@@ -253,9 +195,9 @@ section h2::before {
   justify-content: center;
   align-items: center;
   z-index: 9999;
-  opacity: 1; /* Overlay starts visible */
+  opacity: 1;
   animation: introFadeOut 3.0s ease forwards;
-  animation-delay: 2.0s; /* how long the logo stays before fading */
+  animation-delay: 2.0s;
 }
 
 #intro-logo {
@@ -276,7 +218,9 @@ section h2::before {
   to   { opacity: 0; visibility: hidden; }
 }
 
-/* ---- Timeline ---- */
+/* ==========================================================
+   Ablauf (Timeline)
+   ========================================================== */
 
 .timeline-section {
   padding-bottom: 20px;
@@ -300,26 +244,21 @@ section h2::before {
   background: #d8c3b4;
   opacity: 0.5;
   border-radius: 2px;
-
-  /* Linie wächst beim Scrollen */
   animation: growLine 1.6s ease forwards;
   animation-delay: 0.2s;
 }
 
-/* Animation für Linie */
 @keyframes growLine {
   from { height: 0; }
-  to { height: 100%; }
+  to   { height: 100%; }
 }
 
-/* Einzelaeintrag */
+/* Einzelner Eintrag */
 .timeline-item {
   position: relative;
   display: flex;
   gap: 20px;
   margin-bottom: 40px;
-
-  /* Scroll-Fade-In */
   opacity: 0;
   transform: translateY(20px);
 }
@@ -328,7 +267,6 @@ section h2::before {
   animation: fadeSlideIn 0.8s ease forwards;
 }
 
-/* Stagger */
 .timeline-item:nth-child(1).visible { animation-delay: 0.1s; }
 .timeline-item:nth-child(2).visible { animation-delay: 0.2s; }
 .timeline-item:nth-child(3).visible { animation-delay: 0.3s; }
@@ -336,7 +274,7 @@ section h2::before {
 .timeline-item:nth-child(5).visible { animation-delay: 0.5s; }
 .timeline-item:nth-child(6).visible { animation-delay: 0.6s; }
 
-/* Punkt */
+/* Punkt auf der Linie */
 .timeline-item::before {
   content: "";
   position: absolute;
@@ -348,8 +286,6 @@ section h2::before {
   border: 2px solid #c2a28d;
   border-radius: 50%;
   transform: scale(0);
-
-  /* Bounce-Effekt beim Einblenden */
   animation: popDot 0.5s ease forwards;
   animation-delay: 0.4s;
   z-index: 2;
@@ -372,7 +308,7 @@ section h2::before {
   padding-right: 20px;
 }
 
-/* Cards */
+/* Karte */
 .timeline-content {
   background: white;
   padding: 20px;
@@ -382,7 +318,6 @@ section h2::before {
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-/* Subtiler Hover */
 .timeline-content:hover {
   transform: translateY(-4px);
   box-shadow: 0 8px 20px rgba(0,0,0,0.1);
@@ -398,105 +333,103 @@ section h2::before {
   margin-bottom: 0;
 }
 
-
-/* ---- MOBILE ---- */
-@media (max-width: 600px) {
-
-  .timeline::before {
-    left: 20px;
-  }
-
-  .timeline-item::before {
-    left: 14px;
-    top: 8px;
-  }
-
-  .timeline-item {
-    flex-direction: column;
-    align-items: flex-start;
-    padding-left: 40px;
-    gap: 4px;
-  }
-
-  .timeline-time {
-    order: 1;
-    width: auto;
-    text-align: left;
-    padding: 0;
-    margin: 6px 0 0 0;
-    font-size: 1rem;
-  }
-
-  .timeline-content {
-    order: 2;
-    width: 100%;
-  }
-}
-
-/* ---- Fade-In Keyframes ---- */
 @keyframes fadeSlideIn {
-  0% {
-    opacity: 0;
-    transform: translateY(20px);
+  0%   { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ==========================================================
+   Infos (Logistik)
+   ========================================================== */
+
+/* Zwei Spalten: Text und Karte */
+.info-grid {
+  display: flex;
+  gap: 32px;
+  align-items: stretch;
+  margin-top: 24px;
+}
+
+.info-text,
+.info-map {
+  flex: 1;
+}
+
+.info-text p {
+  margin-bottom: 0.75rem;
+}
+
+.info-map iframe {
+  width: 100%;
+  min-height: 260px;
+  border: 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* Sprunglinks */
+section[id] {
+  scroll-margin-top: 24px;
+}
+
+.info-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 24px;
+  margin: 24px 0 8px;
+}
+
+.info-card h3 {
+  margin-top: 0;
+  color: #6e4c3a;
+  font-size: 1.3rem;
+}
+
+.info-card h4 {
+  margin: 24px 0 12px;
+  color: #6e4c3a;
+  font-size: 1.1rem;
+}
+
+.info-card h4:first-of-type {
+  margin-top: 12px;
+}
+
+.info-card p {
+  margin-bottom: 0.75rem;
+}
+
+.info-card p:last-child {
+  margin-bottom: 0;
+}
+
+.info-card a {
+  color: #6e4c3a;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(194,162,141,0.6);
+  padding-bottom: 1px;
+  transition: border-color 0.25s;
+}
+
+.info-card a:hover {
+  border-bottom-color: #c2a28d;
+}
+
+/* Responsiv: Infos untereinander */
+@media (max-width: 800px) {
+  .info-grid {
+    flex-direction: column;
   }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
+
+  .info-map iframe {
+    min-height: 220px;
   }
 }
 
-/* ---- DARK MODE (system detection) ---- */
-
-@media (prefers-color-scheme: dark) {
-
-  body {
-    background: #1e1c1a;
-    color: #f0e8e0;
-  }
-
-  section {
-    background: #2e2b29;
-    box-shadow: 0 4px 16px rgba(0,0,0,0.4);
-  }
-
-  footer {
-    color: #b9b0a7;
-  }
-
-  .timeline::before {
-    background: #a58e7e;
-    opacity: 0.5;
-  }
-
-  .timeline-item::before {
-    background: #2e2b29;
-    border-color: #a58e7e;
-  }
-
-  .timeline-time {
-    color: #d8c3b4;
-  }
-
-  .timeline-content {
-    background: #363330;
-    box-shadow: 0 4px 14px rgba(0,0,0,0.5);
-    color: #efe7df;
-  }
-
-  .timeline-content h3 {
-    color: #e9dccd;
-  }
-
-  nav a {
-    color: #e9dccd;
-  }
-
-  nav a:hover::after {
-    background-color: #c7b3a2;
-  }
-}
-  
-  /* ---- RSVP / Anmeldung ---- */
+/* ==========================================================
+   Anmeldung (RSVP)
+   ========================================================== */
 
 /* Sicherstellen, dass hidden wirklich versteckt */
 [hidden] {
@@ -622,8 +555,127 @@ section h2::before {
   opacity: 0;
 }
 
-/* Dark Mode für Formular */
+/* ==========================================================
+   Mobile (bis 600 px)
+   ========================================================== */
+
+@media (max-width: 600px) {
+
+  /* Hero mit eigenem Hochformat-Bild */
+  .hero {
+    height: 60vh;
+    background-image: url('../assets/images/hero-mobile.jpg');
+    background-position: center;
+  }
+
+  .hero-text {
+    top: 5px;
+    bottom: auto;
+    left: 20px;
+    right: 20px;
+  }
+
+  .hero-text p {
+    margin-top: 0;
+  }
+
+  /* Logo auf dem Handy */
+  .hero-logo {
+    width: 70vw;
+    max-width: 300px;
+    margin-bottom: 4px;
+  }
+
+  /* Timeline: Linie und Punkte nach links */
+  .timeline::before {
+    left: 20px;
+  }
+
+  .timeline-item::before {
+    left: 14px;
+    top: 8px;
+  }
+
+  .timeline-item {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 40px;
+    gap: 4px;
+  }
+
+  .timeline-time {
+    order: 1;
+    width: auto;
+    text-align: left;
+    padding: 0;
+    margin: 6px 0 0 0;
+    font-size: 1rem;
+  }
+
+  .timeline-content {
+    order: 2;
+    align-self: stretch;
+  }
+}
+
+/* ==========================================================
+   Dark Mode (Systemeinstellung)
+   ========================================================== */
+
 @media (prefers-color-scheme: dark) {
+
+  body {
+    background: #1e1c1a;
+    color: #f0e8e0;
+  }
+
+  section {
+    background: #2e2b29;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+  }
+
+  footer {
+    color: #b9b0a7;
+  }
+
+  nav a {
+    color: #e9dccd;
+  }
+
+  nav a:hover::after {
+    background-color: #c7b3a2;
+  }
+
+  .timeline::before {
+    background: #a58e7e;
+    opacity: 0.5;
+  }
+
+  .timeline-item::before {
+    background: #2e2b29;
+    border-color: #a58e7e;
+  }
+
+  .timeline-time {
+    color: #d8c3b4;
+  }
+
+  .timeline-content {
+    background: #363330;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.5);
+    color: #efe7df;
+  }
+
+  .timeline-content h3 {
+    color: #e9dccd;
+  }
+
+  .info-card h3,
+  .info-card h4,
+  .info-card a {
+    color: #e9dccd;
+  }
+
   .form-group label,
   .form-group legend,
   .rsvp-success {
@@ -641,107 +693,3 @@ section h2::before {
     border-color: #4a443f;
   }
 }
-
-/* ---- Infos: Sprunglinks & Karten ---- */
-
-/* Sprungziele: Überschrift bleibt beim Anspringen sichtbar */
-section[id] {
-  scroll-margin-top: 24px;
-}
-
-.info-nav {
-  flex-wrap: wrap;
-  row-gap: 12px;
-  margin: 24px 0 8px;
-}
-
-.info-card h3 {
-  margin-top: 0;
-  color: #6e4c3a;
-  font-size: 1.3rem;
-}
-
-.info-card p {
-  margin-bottom: 0.75rem;
-}
-
-.info-card p:last-child {
-  margin-bottom: 0;
-}
-
-.coming-soon {
-  color: #9b8b7c;
-  font-style: italic;
-  margin: 0;
-}
-
-/* Dark Mode */
-@media (prefers-color-scheme: dark) {
-  .info-card h3 {
-    color: #e9dccd;
-  }
-
-  .coming-soon {
-    color: #b9b0a7;
-  }
-}
-
-/* ---- Infos: Unterüberschriften & Links ---- */
-
-.info-card h4 {
-  margin: 24px 0 12px;
-  color: #6e4c3a;
-  font-size: 1.1rem;
-}
-
-.info-card h4:first-of-type {
-  margin-top: 12px;
-}
-
-.info-card a {
-  color: #6e4c3a;
-  text-decoration: none;
-  border-bottom: 1px solid rgba(194,162,141,0.6);
-  padding-bottom: 1px;
-  transition: border-color 0.25s;
-}
-
-.info-card a:hover {
-  border-bottom-color: #c2a28d;
-}
-
-@media (prefers-color-scheme: dark) {
-  .info-card h4,
-  .info-card a {
-    color: #e9dccd;
-  }
-}
-
-/* ---- Hero: Schriftzug als Grafik ---- */
-.hero-logo {
-  display: block;
-  width: 60vw;
-  max-width: 320px;
-  height: auto;
-  margin-bottom: -50px;
-  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.35));
-}
-
-@media (max-width: 600px) {
-  .hero-logo {
-    width: 70vw;
-    max-width: 300px;
-    margin-bottom: 4px;
-  }
-}
-/* ---- Hero: Sprachabhängige Logos ---- */
-html[lang="de"] .hero-logo-en,
-html[lang="en"] .hero-logo-de {
-  display: none;
-}
-
-
-
-
-
-
