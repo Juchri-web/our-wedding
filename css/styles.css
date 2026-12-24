@@ -587,19 +587,19 @@ section[id] {
   }
 
   /* Timeline: Linie und Punkte nach links */
-  .timeline::before {
-    left: 20px;
+   .timeline::before {
+    left: 8px;
   }
 
   .timeline-item::before {
-    left: 14px;
+    left: 0;
     top: 8px;
   }
 
   .timeline-item {
     flex-direction: column;
     align-items: flex-start;
-    padding-left: 40px;
+    padding-left: 32px;
     gap: 4px;
   }
 
