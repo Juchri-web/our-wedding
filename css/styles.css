@@ -583,7 +583,7 @@ section[id] {
   .hero-logo {
     width: 70vw;
     max-width: 300px;
-    margin-bottom: 4px;
+    margin-bottom: -40px;
   }
 
   /* Timeline: Linie und Punkte nach links */
