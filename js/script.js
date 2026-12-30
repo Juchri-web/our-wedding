@@ -7,7 +7,7 @@ function setLanguage(lang) {
   // normale Texte
   document.querySelectorAll("[data-de]").forEach(el => {
     const text = el.getAttribute(`data-${lang}`);
-    if (text !== null) el.textContent = text;
+        if (text !== null) el.innerHTML = text;
   });
 
   // Titel separat

@@ -624,6 +624,19 @@ section[id] {
   }
 }
 
+/* Links im Fließtext */
+.inline-link {
+  color: #6e4c3a;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(194,162,141,0.6);
+  padding-bottom: 1px;
+}
+
+.inline-link:hover {
+  border-bottom-color: #c2a28d;
+}
+
+
 /* ==========================================================
    Dark Mode (Systemeinstellung)
    ========================================================== */
@@ -698,4 +711,9 @@ section[id] {
   .radio-option {
     border-color: #4a443f;
   }
+
+  .inline-link {
+    color: #e9dccd;
+  }
+
 }
