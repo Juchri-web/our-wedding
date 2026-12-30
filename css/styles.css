@@ -636,6 +636,66 @@ section[id] {
   border-bottom-color: #c2a28d;
 }
 
+ /* ---- Countdown ---- */
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-top: 16px;
+  text-align: center;
+}
+
+.countdown-value {
+  display: block;
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: #6e4c3a;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.countdown-label {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.7rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #9b8b7c;
+}
+
+.countdown-done {
+  text-align: center;
+  color: #6e4c3a;
+  font-size: 1.15rem;
+  margin: 16px 0 0;
+}
+
+@media (min-width: 600px) {
+  .countdown {
+    gap: 24px;
+  }
+
+  .countdown-value {
+    font-size: 3rem;
+  }
+
+  .countdown-label {
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .countdown-value,
+  .countdown-done {
+    color: #e9dccd;
+  }
+
+  .countdown-label {
+    color: #b9b0a7;
+  }
+}
+
 /* ==========================================================
    Dark Mode (Systemeinstellung)
    ========================================================== */
@@ -714,65 +774,5 @@ section[id] {
   .inline-link {
     color: #e9dccd;
   }
-
-  /* ---- Countdown ---- */
-.countdown {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 8px;
-  margin-top: 16px;
-  text-align: center;
-}
-
-.countdown-value {
-  display: block;
-  font-size: 2.2rem;
-  font-weight: 600;
-  color: #6e4c3a;
-  line-height: 1.1;
-  font-variant-numeric: tabular-nums;
-}
-
-.countdown-label {
-  display: block;
-  margin-top: 4px;
-  font-size: 0.7rem;
-  letter-spacing: 0.5px;
-  text-transform: uppercase;
-  color: #9b8b7c;
-}
-
-.countdown-done {
-  text-align: center;
-  color: #6e4c3a;
-  font-size: 1.15rem;
-  margin: 16px 0 0;
-}
-
-@media (min-width: 600px) {
-  .countdown {
-    gap: 24px;
-  }
-
-  .countdown-value {
-    font-size: 3rem;
-  }
-
-  .countdown-label {
-    font-size: 0.85rem;
-    letter-spacing: 1px;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  .countdown-value,
-  .countdown-done {
-    color: #e9dccd;
-  }
-
-  .countdown-label {
-    color: #b9b0a7;
-  }
-}
 
 }
