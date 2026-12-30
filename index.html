@@ -61,8 +61,41 @@
         <p data-de="Auf dieser Website findet ihr alle wichtigen Informationen zur Feier."
            data-en="On this website you’ll find all important information about the celebration."></p>
 
-           <p data-de='Bitte meldet euch bis zum 28.02.2027 an. Das könnt ihr über den Reiter <a href="rsvp.html" class="inline-link">Anmeldung</a> tun.'
-   data-en='Please let us know by February 28, 2027 whether you can join us. You can do so by clicking the <a href="rsvp.html" class="inline-link">RSVP</a> link.'></p>
+        <p data-de='Bitte meldet euch bis zum 28.02.2027 an. Das könnt ihr über den Reiter <a href="rsvp.html" class="inline-link">Anmeldung</a> tun.'
+           data-en='Please let us know by February 28, 2027 whether you can join us. You can do so by clicking the <a href="rsvp.html" class="inline-link">RSVP</a> link.'></p>
+      </section>
+
+           <!-- Countdown -->
+      <section class="countdown-section" id="countdown">
+        <h2 data-de="Noch bis zu unserem Tag" data-en="Counting down to our day"></h2>
+
+        <div class="countdown" id="cd-grid" role="timer">
+          <div class="countdown-unit">
+            <span class="countdown-value" id="cd-days">--</span>
+            <span class="countdown-label" data-de="Tage" data-en="Days"></span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-value" id="cd-hours">--</span>
+            <span class="countdown-label" data-de="Stunden" data-en="Hours"></span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-value" id="cd-minutes">--</span>
+            <span class="countdown-label" data-de="Minuten" data-en="Minutes"></span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-value" id="cd-seconds">--</span>
+            <span class="countdown-label" data-de="Sekunden" data-en="Seconds"></span>
+          </div>
+        </div>
+
+        <p id="cd-done" class="countdown-done" hidden
+           data-de="Heute ist es so weit!"
+           data-en="Today is the day!"></p>
+      </section>
+
+      <!-- Danke-Nachricht ab 26.09.2027 -->
+      <section class="thanks-section" id="thanks" hidden>
+        <h2 data-de="Danke, dass ihr da wart!" data-en="Thank you for being there!"></h2>
       </section>
 
     </main>
@@ -75,5 +108,7 @@
   </div> <!-- END CONTAINER -->
 
   <script src="js/script.js"></script>
+  <script src="js/countdown.js"></script>
+
 </body>
 </html>
